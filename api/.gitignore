@@ -1,0 +1,34 @@
+# Bundler / vendored gems
+/vendor/bundle
+/vendor/cache
+/.bundle
+
+# Rails runtime files
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/tmp/pids/*
+!/tmp/pids/.keep
+
+# Bootsnap and other caches
+/tmp/cache
+/.cache
+
+# Local databases and storage
+/storage/*
+!/storage/.keep
+*.sqlite3
+*.sqlite3-*
+
+# Secrets
+/config/master.key
+/config/*.key
+.env*
+!.env.example
+
+# Coverage / test output
+/coverage
+/spec/examples.txt
+
+.DS_Store
